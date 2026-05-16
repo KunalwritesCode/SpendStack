@@ -257,6 +257,179 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* ------------------------------------------------------------------ */
+/* Hero — centered layout (landing page)                              */
+/* ------------------------------------------------------------------ */
+
+.hero-centered {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 5rem 2rem 4rem;
+    gap: 3rem;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-centered .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.75rem;
+}
+
+.hero-badge-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+}
+
+.hero-centered .hero-title {
+    font-size: clamp(2.6rem, 6vw, 4.2rem);
+    margin-bottom: 1.25rem;
+}
+
+.hero-title-accent {
+    display: block;
+    color: var(--accent);
+    font-style: normal;
+}
+
+.hero-centered .hero-subtitle {
+    max-width: 520px;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.hero-centered .hero-actions {
+    justify-content: center;
+}
+
+/* ------------------------------------------------------------------ */
+/* Mock window (landing page hero visual)                              */
+/* ------------------------------------------------------------------ */
+
+.mock-window {
+    width: 100%;
+    max-width: 660px;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.08);
+    background: var(--paper-warm);
+}
+
+.mock-window-chrome {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 12px 16px;
+    background: var(--paper-warm);
+    border-bottom: 1px solid var(--border);
+}
+
+.mock-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+}
+
+.mock-dot--red    { background: #ff5f57; }
+.mock-dot--yellow { background: #ffbd2e; }
+.mock-dot--green  { background: #28c840; }
+
+.mock-window-body {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.mock-stat-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.mock-stat-card {
+    background: var(--paper-card);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    padding: 14px 16px;
+}
+
+.mock-stat-label {
+    font-size: 0.75rem;
+    color: var(--ink-muted);
+    margin-bottom: 4px;
+}
+
+.mock-stat-value {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 4px;
+    letter-spacing: -0.02em;
+}
+
+.mock-stat-tag {
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.mock-stat-tag--red   { color: var(--danger); }
+.mock-stat-tag--green { color: var(--accent); }
+.mock-stat-tag--muted { color: var(--ink-muted); }
+
+.mock-bars-card {
+    background: var(--paper-card);
+    border: 1px solid var(--border-soft);
+    border-radius: var(--radius-md);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.mock-hbar-row {
+    display: grid;
+    grid-template-columns: 52px 1fr;
+    align-items: center;
+    gap: 12px;
+}
+
+.mock-hbar-label {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--ink-soft);
+    text-align: left;
+}
+
+.mock-hbar-track {
+    height: 10px;
+    background: var(--border-soft);
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+.mock-hbar {
+    height: 100%;
+    border-radius: 999px;
+}
+
+.mock-hbar--amber  { background: #d97706; }
+.mock-hbar--blue   { background: #3b82f6; }
+.mock-hbar--purple { background: #7c3aed; }
+
+/* ------------------------------------------------------------------ */
 /* Buttons                                                             */
 /* ------------------------------------------------------------------ */
 
@@ -583,4 +756,6 @@ a { color: inherit; text-decoration: none; }
 @media (max-width: 600px) {
     .nav-links a:not(.nav-cta) { display: none; }
     .hero { padding: 3rem 1rem 2rem; }
+    .mock-stat-row { grid-template-columns: 1fr; }
+    .hero-centered .hero-title { font-size: 2.2rem; }
 }
